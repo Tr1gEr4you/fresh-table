@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "strict": true,
+        "declaration": true,
+        "composite": true,
+        "baseUrl": ".",
+        "paths": {
+            "fresh-table-core": ["packages/core/src"],
+            "fresh-table-react": ["packages/react"]
+        }
+    },
+    "references": [{ "path": "./packages/core" }, { "path": "./packages/react" }]
+}

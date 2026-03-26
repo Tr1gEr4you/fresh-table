@@ -1,10 +1,7 @@
 {
-    "name": "tr1ger4you@fresh-table-core",
+    "name": "tr1ger4you@fresh-table",
     "version": "0.0.1",
-    "description": "Fresh table core",
     "author": "Tr1gEr",
-    "type": "commonjs",
-    "main": "index.js",
     "scripts": {
         "test": "tsc -p tsconfig.json"
     },
